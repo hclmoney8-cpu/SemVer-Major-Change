@@ -1,0 +1,626 @@
+Welcome to Termux
+
+Docs:       https://doc.termux.com
+Community:  https://community.termux.com
+
+Working with packages:
+ - Search:  pkg search <query>
+ - Install: pkg install <package>
+ - Upgrade: pkg upgrade
+
+Report issues at https://bugs.termux.com
+~ $ pkg install update
+Get:1 https://termux.net stable InRelease [1089 B]
+Get:2 https://termux.net stable/main arm Packages [
+244 kB]
+Fetched 245 kB in 2s (120 kB/s)
+19 packages can be upgraded. Run 'apt list --upgrad
+able' to see them.
+Error: Unable to locate package update
+~ $ pkg install gem
+Error: Unable to locate package gem
+~ $ npm install update
+The program npm is not installed. Install it by exe
+cuting:
+ pkg install npm
+~ $ pkg install npm
+Installing:
+  npm
+
+Installing dependencies:
+  c-ares  libicu  libsqlite  nodejs  resolv-conf
+
+Suggested packages:
+  clang  make  pkg-config  python
+
+Summary:
+  Upgrading: 0, Installing: 6, Removing: 0, Not Upg
+rading: 19
+  Download size: 21.2 MB
+  Space needed: 96.1 MB
+
+Continue? [Y/n] Y
+Get:1 https://termux.net stable/main arm resolv-con
+f arm 1.3 [992 B]
+Get:2 https://termux.net stable/main arm c-ares arm
+ 1.34.6 [184 kB]
+Get:3 https://termux.net stable/main arm libicu arm
+ 78.3 [10.0 MB]
+Get:4 https://termux.net stable/main arm libsqlite 
+arm 3.53.0 [684 kB]
+Get:5 https://termux.net stable/main arm nodejs arm
+ 25.8.2 [8550 kB]
+Get:6 https://termux.net stable/main arm npm all 11
+.12.1 [1748 kB]
+Fetched 21.2 MB in 1min 29s (238 kB/s)
+Selecting previously unselected package resolv-conf
+.
+(Reading database ... 3790 files and directories cu
+rrently installed.)
+Preparing to unpack .../0-resolv-conf_1.3_arm.deb .
+..
+Unpacking resolv-conf (1.3) ...
+Selecting previously unselected package c-ares.
+Preparing to unpack .../1-c-ares_1.34.6_arm.deb ...
+Unpacking c-ares (1.34.6) ...
+Selecting previously unselected package libicu.
+Preparing to unpack .../2-libicu_78.3_arm.deb ...
+Unpacking libicu (78.3) ...
+Selecting previously unselected package libsqlite.
+Preparing to unpack .../3-libsqlite_3.53.0_arm.deb 
+...
+Unpacking libsqlite (3.53.0) ...
+Selecting previously unselected package nodejs.
+Preparing to unpack .../4-nodejs_25.8.2_arm.deb ...
+Unpacking nodejs (25.8.2) ...
+Selecting previously unselected package npm.
+Preparing to unpack .../5-npm_11.12.1_all.deb ...
+Unpacking npm (11.12.1) ...
+Setting up resolv-conf (1.3) ...
+Setting up libicu (78.3) ...
+Setting up libsqlite (3.53.0) ...
+Setting up c-ares (1.34.6) ...
+Setting up nodejs (25.8.2) ...
+Setting up npm (11.12.1) ...
+Earlier versions of npm bundled with nodejs and nod
+ejs-lts used to set npm config foreground-scripts t
+o true.
+This is no longer the case. If you had set this con
+fig, you might want to unset it now.
+You can do this by running: npm config delete foreg
+round-scripts
+~ $ npm install update
+npm warn deprecated lodash.isequal@4.5.0: This pack
+age is deprecated. Use require('node:util').isDeepS
+trictEqual instead.
+npm warn deprecated inflight@1.0.6: This module is 
+not supported, and leaks memory. Do not use it. Che
+ck out lru-cache if you want a good and tested way 
+to coalesce async requests by a key value, which is
+ much more comprehensive and powerful.
+npm warn deprecated rimraf@2.7.1: Rimraf versions p
+rior to v4 are no longer supported
+npm warn deprecated glob@7.2.3: Old versions of glo
+b are not supported, and contain widely publicized 
+security vulnerabilities, which have been fixed in 
+the current version. Please update. Support for old
+ versions may be purchased (at exorbitant rates) by
+ contacting i@izs.me
+npm warn deprecated set-value@0.2.0: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated glob@5.0.15: Old versions of gl
+ob are not supported, and contain widely publicized
+ security vulnerabilities, which have been fixed in
+ the current version. Please update. Support for ol
+d versions may be purchased (at exorbitant rates) b
+y contacting i@izs.me
+npm warn deprecated set-value@0.4.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.4.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.4.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.4.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.3.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+npm warn deprecated set-value@0.4.3: Critical bug f
+ixed in v3.0.1, please upgrade to the latest versio
+n.
+
+added 625 packages in 2m
+
+15 packages are looking for funding
+  run `npm fund` for details
+~ $ npm fund
+home
+├── https://github.com/sponsors/ljharb
+│   └── minimist@1.2.8, function-bind@1.1.2, is-arg
+uments@1.2.0, call-bound@1.0.4, get-intrinsic@1.3.0
+, gopd@1.2.0, has-symbols@1.1.0, has-tostringtag@1.
+0.2, resolve@1.22.12, is-core-module@2.16.1, suppor
+ts-preserve-symlinks-flag@1.0.0, is-date-object@1.1
+.0
+├── https://github.com/sponsors/sindresorhus
+│   └── component-emitter@1.3.1
+├── https://paulmillr.com/funding/
+│   └── async-each@1.0.6
+└── https://github.com/sponsors/isaacs
+    └── glob@7.2.3
+
+~ $ pkg install ruby
+Installing:
+  ruby
+
+Installing dependencies:
+  clang                libllvm  llvm
+  libandroid-execinfo  libxml2  make
+  libcompiler-rt       libyaml  ndk-sysroot
+  libffi               lld      zstd
+
+Recommended packages:
+  pkg-config
+
+Summary:
+  Upgrading: 0, Installing: 13, Removing: 0, Not Up
+grading: 19
+  Download size: 93.1 MB
+  Space needed: 456 MB
+
+Continue? [Y/n] Y
+Get:1 https://termux.net stable/main arm libcompile
+r-rt arm 21.1.8-2 [1577 kB]
+Get:2 https://termux.net stable/main arm libffi arm
+ 3.4.7-2 [29.0 kB]
+Get:3 https://termux.net stable/main arm libxml2 ar
+m 2.15.2-2 [405 kB]
+Get:4 https://termux.net stable/main arm zstd arm 1
+.5.7-1 [416 kB]
+Get:5 https://termux.net stable/main arm libllvm ar
+m 21.1.8-2 [31.7 MB]
+Get:6 https://termux.net stable/main arm lld arm 21
+.1.8-2 [3060 kB]
+Get:7 https://termux.net stable/main arm llvm arm 2
+1.1.8-2 [15.4 MB]
+Ign:7 https://termux.net stable/main arm llvm arm 2
+1.1.8-2
+Get:8 https://termux.net stable/main arm ndk-sysroo
+t arm 29-2 [1946 kB]
+Get:9 https://termux.net stable/main arm clang arm 
+21.1.8-2 [30.0 MB]
+Get:10 https://termux.net stable/main arm libandroi
+d-execinfo arm 0.1-3 [9516 B]
+Get:11 https://termux.net stable/main arm libyaml a
+rm 0.2.5-5 [42.0 kB]
+Get:12 https://termux.net stable/main arm make arm 
+4.4.1-1 [235 kB]
+Get:13 https://termux.net stable/main arm ruby arm 
+3.4.1-2 [8326 kB]
+Get:7 https://termux.net stable/main arm llvm arm 2
+1.1.8-2 [15.4 MB]
+Fetched 90.5 MB in 3min 13s (470 kB/s)
+Selecting previously unselected package libcompiler
+-rt.
+(Reading database ... 6631 files and directories cu
+rrently installed.)
+Preparing to unpack .../00-libcompiler-rt_21.1.8-2_
+arm.deb ...
+Unpacking libcompiler-rt (21.1.8-2) ...
+Selecting previously unselected package libffi.
+Preparing to unpack .../01-libffi_3.4.7-2_arm.deb .
+..
+Unpacking libffi (3.4.7-2) ...
+Selecting previously unselected package libxml2.
+Preparing to unpack .../02-libxml2_2.15.2-2_arm.deb
+ ...
+Unpacking libxml2 (2.15.2-2) ...
+Selecting previously unselected package zstd.
+Preparing to unpack .../03-zstd_1.5.7-1_arm.deb ...
+Unpacking zstd (1.5.7-1) ...
+Selecting previously unselected package libllvm.
+Preparing to unpack .../04-libllvm_21.1.8-2_arm.deb
+ ...
+Unpacking libllvm (21.1.8-2) ...
+Selecting previously unselected package lld.
+Preparing to unpack .../05-lld_21.1.8-2_arm.deb ...
+Unpacking lld (21.1.8-2) ...
+Selecting previously unselected package llvm.
+Preparing to unpack .../06-llvm_21.1.8-2_arm.deb ..
+.
+Unpacking llvm (21.1.8-2) ...
+Selecting previously unselected package ndk-sysroot
+.
+Preparing to unpack .../07-ndk-sysroot_29-2_arm.deb
+ ...
+Unpacking ndk-sysroot (29-2) ...
+Selecting previously unselected package clang.
+Preparing to unpack .../08-clang_21.1.8-2_arm.deb .
+..
+Unpacking clang (21.1.8-2) ...
+Selecting previously unselected package libandroid-
+execinfo.
+Preparing to unpack .../09-libandroid-execinfo_0.1-
+3_arm.deb ...
+Unpacking libandroid-execinfo (0.1-3) ...
+Selecting previously unselected package libyaml.
+Preparing to unpack .../10-libyaml_0.2.5-5_arm.deb 
+...
+Unpacking libyaml (0.2.5-5) ...
+Selecting previously unselected package make.
+Preparing to unpack .../11-make_4.4.1-1_arm.deb ...
+Unpacking make (4.4.1-1) ...
+Selecting previously unselected package ruby.
+Preparing to unpack .../12-ruby_3.4.1-2_arm.deb ...
+Unpacking ruby (3.4.1-2) ...
+Setting up ndk-sysroot (29-2) ...
+Setting up libffi (3.4.7-2) ...
+Setting up libandroid-execinfo (0.1-3) ...
+Setting up libyaml (0.2.5-5) ...
+Setting up ruby (3.4.1-2) ...
+Setting up make (4.4.1-1) ...
+Setting up libcompiler-rt (21.1.8-2) ...
+Setting up libxml2 (2.15.2-2) ...
+Setting up zstd (1.5.7-1) ...
+Setting up libllvm (21.1.8-2) ...
+Setting up lld (21.1.8-2) ...
+Setting up llvm (21.1.8-2) ...
+Setting up clang (21.1.8-2) ...
+~ $ gem install gifts
+Fetching diff-lcs-1.6.2.gem
+Fetching posix-spawn-0.3.15.gem
+Fetching pkg-config-1.6.5.gem
+Fetching io-like-0.4.0.gem
+Fetching rroonga-2.1.3.gem
+Fetching archive-zip-0.13.1.gem
+Fetching mime-types-1.25.1.gem
+Fetching charlock_holmes-0.6.9.4.gem
+Fetching gifts-0.0.1.gem
+Successfully installed pkg-config-1.6.5
+Successfully installed io-like-0.4.0
+Successfully installed archive-zip-0.13.1
+Building native extensions. This could take a while
+...
+ERROR:  Error installing gifts:
+        ERROR: Failed to build gem native extension
+.
+
+    current directory: /data/data/com.termux/files/
+usr/lib/ruby/gems/3.4.0/gems/rroonga-2.1.3/ext/groo
+nga
+/data/data/com.termux/files/usr/bin/ruby extconf.rb
+checking for GCC... yes
+checking for Win32 OS... no
+checking for groonga version (>= 2.1.2)... no (none
+xistent)
+downloading http://packages.groonga.org/source/groo
+nga/groonga-2.1.2.tar.gz...*** extconf.rb failed **
+*
+Could not create Makefile due to some reason, proba
+bly lack of necessary
+libraries and/or headers.  Check the mkmf.log file 
+for more details.  You may
+need configuration options.
+
+Provided configuration options:
+        --with-opt-dir
+        --without-opt-dir
+        --with-opt-include=${opt-dir}/include
+        --without-opt-include
+        --with-opt-lib=${opt-dir}/lib
+        --without-opt-lib
+        --with-make-prog
+        --without-make-prog
+        --srcdir=.
+        --curdir
+        --ruby=/data/data/com.termux/files/usr/bin/
+$(RUBY_BASE_NAME)
+        --with-pkg-config
+        --without-pkg-config
+        --with-pkg-config-path
+        --without-pkg-config-path
+        --with-override-variables
+        --without-override-variables
+extconf.rb:91:in 'File#initialize': No such file or
+ directory @ rb_sysopen - http://packages.groonga.o
+rg/source/groonga/groonga-2.1.2.tar.gz (Errno::ENOE
+NT)
+        from extconf.rb:91:in 'Kernel#open'
+        from extconf.rb:91:in 'Object#download'
+        from extconf.rb:163:in 'Object#build_groong
+a'
+        from extconf.rb:78:in 'block in Object#inst
+all_groonga_locally'
+        from extconf.rb:74:in 'Dir.chdir'
+        from extconf.rb:74:in 'Object#install_groon
+ga_locally'
+        from extconf.rb:211:in '<main>'
+
+To see why this extension failed to compile, please
+ check the mkmf.log which can be found here:
+
+  /data/data/com.termux/files/usr/lib/ruby/gems/3.4
+.0/extensions/arm-linux-androideabi/3.4.0/rroonga-2
+.1.3/mkmf.log
+
+extconf failed, exit code 1
+
+Gem files will remain installed in /data/data/com.t
+ermux/files/usr/lib/ruby/gems/3.4.0/gems/rroonga-2.
+1.3 for inspection.
+Results logged to /data/data/com.termux/files/usr/l
+ib/ruby/gems/3.4.0/extensions/arm-linux-androideabi
+/3.4.0/rroonga-2.1.3/gem_make.out
+^[[A
+A new release of RubyGems is available: 3.6.2 → 4.0
+.10!
+Run `gem update --system 4.0.10` to update your ins
+tallation.
+
+~ $ gem install gifts
+Building native extensions. This could take a while
+...
+ERROR:  Error installing gifts:
+        ERROR: Failed to build gem native extension
+.
+
+    current directory: /data/data/com.termux/files/
+usr/lib/ruby/gems/3.4.0/gems/rroonga-2.1.3/ext/groo
+nga
+/data/data/com.termux/files/usr/bin/ruby extconf.rb
+checking for GCC... yes
+checking for Win32 OS... no
+checking for groonga version (>= 2.1.2)... no (none
+xistent)
+downloading http://packages.groonga.org/source/groo
+nga/groonga-2.1.2.tar.gz...*** extconf.rb failed **
+*
+Could not create Makefile due to some reason, proba
+bly lack of necessary
+libraries and/or headers.  Check the mkmf.log file 
+for more details.  You may
+need configuration options.
+
+Provided configuration options:
+        --with-opt-dir
+        --without-opt-dir
+        --with-opt-include=${opt-dir}/include
+        --without-opt-include
+        --with-opt-lib=${opt-dir}/lib
+        --without-opt-lib
+        --with-make-prog
+        --without-make-prog
+        --srcdir=.
+        --curdir
+        --ruby=/data/data/com.termux/files/usr/bin/
+$(RUBY_BASE_NAME)
+        --with-pkg-config
+        --without-pkg-config
+        --with-pkg-config-path
+        --without-pkg-config-path
+        --with-override-variables
+        --without-override-variables
+extconf.rb:91:in 'File#initialize': No such file or
+ directory @ rb_sysopen - http://packages.groonga.o
+rg/source/groonga/groonga-2.1.2.tar.gz (Errno::ENOE
+NT)
+        from extconf.rb:91:in 'Kernel#open'
+        from extconf.rb:91:in 'Object#download'
+        from extconf.rb:163:in 'Object#build_groong
+a'
+        from extconf.rb:78:in 'block in Object#inst
+all_groonga_locally'
+        from extconf.rb:74:in 'Dir.chdir'
+        from extconf.rb:74:in 'Object#install_groon
+ga_locally'
+        from extconf.rb:211:in '<main>'
+
+To see why this extension failed to compile, please
+ check the mkmf.log which can be found here:
+
+  /data/data/com.termux/files/usr/lib/ruby/gems/3.4
+.0/extensions/arm-linux-androideabi/3.4.0/rroonga-2
+.1.3/mkmf.log
+
+extconf failed, exit code 1
+
+Gem files will remain installed in /data/data/com.t
+ermux/files/usr/lib/ruby/gems/3.4.0/gems/rroonga-2.
+1.3 for inspection.
+Results logged to /data/data/com.termux/files/usr/l
+ib/ruby/gems/3.4.0/extensions/arm-linux-androideabi
+/3.4.0/rroonga-2.1.3/gem_make.out
+~ $ gem install expensive gifts
+ERROR:  Could not find a valid gem 'expensive' (>= 
+0) in any repository
+
+ERROR:  Possible alternatives: expressive, pensive,
+ censive, exclusive, expansion, expedite, expletive
+, exponize, extensible, extension
+
+Building native extensions. This could take a while
+...
+ERROR:  Error installing gifts:
+        ERROR: Failed to build gem native extension
+.
+
+    current directory: /data/data/com.termux/files/
+usr/lib/ruby/gems/3.4.0/gems/rroonga-2.1.3/ext/groo
+nga
+/data/data/com.termux/files/usr/bin/ruby extconf.rb
+checking for GCC... yes
+checking for Win32 OS... no
+checking for groonga version (>= 2.1.2)... no (none
+xistent)
+downloading http://packages.groonga.org/source/groo
+nga/groonga-2.1.2.tar.gz...*** extconf.rb failed **
+*
+Could not create Makefile due to some reason, proba
+bly lack of necessary
+libraries and/or headers.  Check the mkmf.log file 
+for more details.  You may
+need configuration options.
+
+Provided configuration options:
+        --with-opt-dir
+        --without-opt-dir
+        --with-opt-include=${opt-dir}/include
+        --without-opt-include
+        --with-opt-lib=${opt-dir}/lib
+        --without-opt-lib
+        --with-make-prog
+        --without-make-prog
+        --srcdir=.
+        --curdir
+        --ruby=/data/data/com.termux/files/usr/bin/
+$(RUBY_BASE_NAME)
+        --with-pkg-config
+        --without-pkg-config
+        --with-pkg-config-path
+        --without-pkg-config-path
+        --with-override-variables
+        --without-override-variables
+extconf.rb:91:in 'File#initialize': No such file or
+ directory @ rb_sysopen - http://packages.groonga.o
+rg/source/groonga/groonga-2.1.2.tar.gz (Errno::ENOE
+NT)
+        from extconf.rb:91:in 'Kernel#open'
+        from extconf.rb:91:in 'Object#download'
+        from extconf.rb:163:in 'Object#build_groong
+a'
+        from extconf.rb:78:in 'block in Object#inst
+all_groonga_locally'
+        from extconf.rb:74:in 'Dir.chdir'
+        from extconf.rb:74:in 'Object#install_groon
+ga_locally'
+        from extconf.rb:211:in '<main>'
+
+To see why this extension failed to compile, please
+ check the mkmf.log which can be found here:
+
+  /data/data/com.termux/files/usr/lib/ruby/gems/3.4
+.0/extensions/arm-linux-androideabi/3.4.0/rroonga-2
+.1.3/mkmf.log
+
+extconf failed, exit code 1
+
+Gem files will remain installed in /data/data/com.t
+ermux/files/usr/lib/ruby/gems/3.4.0/gems/rroonga-2.
+1.3 for inspection.
+Results logged to /data/data/com.termux/files/usr/l
+ib/ruby/gems/3.4.0/extensions/arm-linux-androideabi
+/3.4.0/rroonga-2.1.3/gem_make.out
+~ $
+~ $
+~ $ npm install julia lang
+npm warn deprecated julia@1.0.0: Package no longer 
+supported. Contact support@npmjs.com for more info.
+npm warn deprecated jquery@1.12.4: This version is 
+deprecated. Please upgrade to the latest version or
+ find support at https://www.herodevs.com/support/j
+query-nes.
+
+added 4 packages, and audited 630 packages in 23s
+
+15 packages are looking for funding
+  run `npm fund` for details
+
+54 vulnerabilities (12 moderate, 7 high, 35 critica
+l)
+
+To address issues that do not require attention, ru
+n:
+  npm audit fix
+
+To address all issues (including breaking changes),
+ run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+~ $ npm audit
+# npm audit report
+
+braces  <3.0.3
+Severity: high
+Uncontrolled resource consumption in braces - https
+://github.com/advisories/GHSA-grv7-fg5c-xmjg
+fix available via `npm audit fix --force`
+Will install update@0.4.2, which is a breaking chan
+ge
+node_modules/braces
+  micromatch  <=4.0.7
+  Depends on vulnerable versions of braces
+  node_modules/micromatch
+    base-config-process  *
+    Depends on vulnerable versions of base-config-s
+chema
+    Depends on vulnerable versions of base-option
+    Depends on vulnerable versions of micromatch
+    node_modules/base-config-process
+      base-cli-process  *
+      Depends on vulnerable versions of base-cli
+      Depends on vulnerable versions of base-cli-sc
+hema
+      Depends on vulnerable versions of base-config
+-process
+      Depends on vulnerable versions of base-option
+      Depends on vulnerable versions of base-pkg
+      node_modules/base-cli-process
+      update  >=0.4.0
+      Depends on vulnerable versions of assemble-co
+re
+      Depends on vulnerable versions of base-cli-pr
+ocess
+      Depends on vulnerable versions of base-config
+-process
+      Depends on vulnerable versions of base-genera
+tors
+      Depends on vulnerable versions of base-questi
+ons
+      Depends on vulnerable versions of base-runtim
+es
+      Depends on vulnerable versions of base-store
+      Depends on vulnerable versions of common-conf
+ig
+      Depends on vulnerable versions of data-store
+      Depends on vulnerable versions of gulp-choose
+-files
+      Depends on vulnerable versions of yargs-parse
+r
+      node_modules/update
+    base-runtimes  >=0.2.0
+    Depends on vulnerable versions of micromatch
+    node_modules/base-runtimes
+    composer  0.11.2 - 2.0.2
+    Depends on vulnerable versions of micromatch
+    node_modules/composer
+      base-task  0.4.1 - 2.0.1
+      Depends on vulnerable versions of composer
+      node_modules/base-task
+        assemble-core  >=0.12.1
+        Depends on vulnerable versions of assemble-
+fs
+  
